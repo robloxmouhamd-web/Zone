@@ -1,0 +1,12 @@
+{
+  "name": "zone-gps-server",
+  "version": "1.0.0",
+  "description": "WebSocket room sync server for ZONE GPS Hide and Seek (4-6+ players)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
